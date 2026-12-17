@@ -7,7 +7,7 @@
 
 ## 自己紹介
 
-果物をまわせ。
+fruits roll
 
 ## GitHub統計
 
