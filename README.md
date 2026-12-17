@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="strawberry-spin.gif" width="200" alt="回転するドット風イチゴ">
-  <img src="apple-spin.gif" width="200" alt="回転するドット風リンゴ">
-  <img src="grape-spin.gif" width="200" alt="回転するドット風ブドウ">
-  <img src="peach-spin.gif" width="200" alt="回転するドット風もも">
+  <img src="strawberry-spin.gif" width="24%" alt="回転するドット風イチゴ">
+  <img src="apple-spin.gif" width="24%" alt="回転するドット風リンゴ">
+  <img src="grape-spin.gif" width="24%" alt="回転するドット風ブドウ">
+  <img src="peach-spin.gif" width="24%" alt="回転するドット風もも">
 </p>
 
 ## 自己紹介
